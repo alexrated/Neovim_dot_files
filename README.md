@@ -1,6 +1,6 @@
 # Neovim Dot Files for Linux
 
-### *A personal Neovim environment for simple web development and scripting*
+### _A personal Neovim environment for simple web development and scripting_
 
 ![kitty termimal emulator](./assets/img/kitty_fastfetch.png)
 ![git promp](./assets/img/git_prompt.png)
@@ -9,11 +9,13 @@
 ![Neovim config](./assets/img/neovim_react.png)
 
 ## About
-Yeah, VS Code is simple and easy to use, as well as highly customisable, although Microsoft telemetry sucks. In times of IA powered IDEs it's more than welcome (at least for me) to have the option of a lightweight yet powerful and customisable text editor that is free of telemetry or any kind of IA features; which can be used for small or medium complexity projects. NeoVim is one of a kind, for sure.
+
+Yeah, VS Code is simple and easy to use, as well as highly customisable, although Microsoft telemetry sucks. In times of AI powered IDEs it's more than welcome (at least for me) to have the option of a lightweight yet powerful and customisable text editor that is free of telemetry or any kind of AI features; which can be used for small or medium complexity projects. NeoVim is one of a kind, for sure.
 
 Dot files in this repo allow you to customize both kitty terminal emulator and NeoVim. It's not my goal to configure a full NeoVim distro but to share some simple configurations in lua to achieve a good enough code editor for React and Vanilla JS web development, as well as Python scripting.
 
 ## Plugins and themes
+
 - Kitty terminal emulator [themes](https://github.com/dexpota/kitty-themes). Snapshots above using Monokai Pro (Filter Octagon)
 - Plugin manager: [lazy.nvim](https://github.com/folke/lazy.nvim)
 - LSP language support via [mason](https://github.com/mason-org/mason-lspconfig.nvim)
@@ -68,25 +70,25 @@ For detailed information, visit [Neovim web site](https://neovim.io/)
 
 - Clone this repo in your home directory:
 
-    ```
-    cd ~ && git clone https://github.com/alexrated/Neovim_dot_files
-    ```
+  ```
+  cd ~ && git clone https://github.com/alexrated/Neovim_dot_files
+  ```
 
-- Once you've cloned, access the directory and copy subdirectories *kitty* and *nvim* to *.config* directory under *home*:
+- Once you've cloned, access the directory and copy subdirectories _kitty_ and _nvim_ to _.config_ directory under _home_:
 
-    ```
-    cd ~/Neovim_dot_files && cp -r kitty nvim ~/.config/
-    ```
+  ```
+  cd ~/Neovim_dot_files && cp -r kitty nvim ~/.config/
+  ```
 
-- Copy files *.bashrc*, *.git-completion.bash* and *.git-promp.sh* to your home directory
+- Copy files _.bashrc_, _.git-completion.bash_ and _.git-promp.sh_ to your home directory
 
-    ```
-    cd ~/Neovim_dot_files && cp .bashrc .git-completion.bash .git-promp.sh ~
-    ```
+  ```
+  cd ~/Neovim_dot_files && cp .bashrc .git-completion.bash .git-promp.sh ~
+  ```
 
 **Important**
 
-If you have a custom *.bashrc*, do a backup before copying this bash configuration, in order to preserve important configurations for you.
+If you have a custom _.bashrc_, do a backup before copying this bash configuration, in order to preserve important configurations for you.
 
 And that's it! Lazy.nvim plugin manager will automatically clone and update all of the plugins. If you want to do a manual update after installation, open Neovim and then call Lazy:
 
@@ -96,7 +98,8 @@ nvim
 ```
 
 ## Kitty customization
-A well documented config file for kitty is stored at *~/.config/kitty/kitty.conf*. A shortcut to access this file is defined in *.bahsrc* file. All you have to do is type ***kittyc*** in terminal and you'll be ready for kitty's customization. File's folders open with *zo* keyboard shortcut and close with *zc*. Read carefully file's comments.
+
+A well documented config file for kitty is stored at _~/.config/kitty/kitty.conf_. A shortcut to access this file is defined in _.bahsrc_ file. All you have to do is type **_kittyc_** in terminal and you'll be ready for kitty's customization. File's folders open with _zo_ keyboard shortcut and close with _zc_. Read carefully file's comments.
 
 **Important!**
 In order to choose a theme for kitty, you'll need to create a symlink:
@@ -106,10 +109,10 @@ In order to choose a theme for kitty, you'll need to create a symlink:
     ln -s ./kitty-themes/themes/Floraverse.conf ~/.config/kitty/theme.conf
     ```
 
-Where *Floraverse.conf* is one of many themes available.
+Where _Floraverse.conf_ is one of many themes available.
 
 ## Important!
 
-- All of the plugins's configurations are written in lua. Configs are found in *~/.config/nvim/lua/plugins*. Custumizations must be done just after reading plugin documentations and having a basic understantig of lua.
-- In addition to Vim's, some useful keyboard shortcuts are defined in *~/.config/nvim/lua/core/keymaps.lua*. There's another bash shortcut to the file. Just type *keys* in your terminal.
+- All of the plugins's configurations are written in lua. Configs are found in _~/.config/nvim/lua/plugins_. Custumizations must be done just after reading plugin documentations and having a basic understantig of lua.
+- In addition to Vim's, some useful keyboard shortcuts are defined in _~/.config/nvim/lua/core/keymaps.lua_. There's another bash shortcut to the file. Just type _keys_ in your terminal.
 - Font used for kitty -and nvim- is Maple Mono. Download at [project's website](https://github.com/subframe7536/maple-font)
